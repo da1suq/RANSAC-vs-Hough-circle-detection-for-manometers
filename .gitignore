@@ -55,4 +55,4 @@ result_*.jpg
 edges_*.jpg
 
 # Параметры Hough 
-*_params.txt
+*_params.txt*.zip
