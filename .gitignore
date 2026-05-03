@@ -1,0 +1,58 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# C++ extension (pybind11 build artifacts)
+*.so
+*.pyd
+*.dll
+*.lib
+*.exp
+ransac_circle_cpp*.pyd
+ransac_circle_cpp*.so
+build/
+*.egg-info/
+
+# Виртуальное окружение
+venv/
+.venv/
+env/
+
+# Данные и результаты 
+dataset/
+results/
+*.jpg
+*.jpeg
+*.png
+*.mp4
+*.avi
+
+# Калибровка 
+*.json
+
+# Аннотации 
+annotations/
+*.xlsx
+
+# IDE
+.vscode/
+.idea/
+*.suo
+*.user
+
+# Временные файлы
+*.tmp
+result.png
+barometer_snapshot.jpg
+результат.jpg
+result_*.jpg
+edges_*.jpg
+
+# Параметры Hough 
+*_params.txt
